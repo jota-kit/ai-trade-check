@@ -30,9 +30,9 @@ python scripts/netpnl.py --claim 110 --trades 18 --wins 18 --leverage 20 --round
 
 ## 직접 검증까지 / Verify it yourself
 
-내 전략·내 AI 신호를 선견 차단 백테스트, 비용을 뺀 순수익, 고칠 수 없는 모의투자 원장으로 검증하는 확장판 **AI Trading Lab**을 준비하고 있습니다. 모의 계산 전용이고 주문 코드는 없습니다.
+내 전략·내 AI 신호를 미래 엿보기 차단 백테스트, 비용을 뺀 순수익, 고칠 수 없는 모의투자 원장으로 검증하는 확장판 **AI Trading Lab** (29,000원): https://www.postype.com/@jota-kit/post/23805170 — 모의 계산 전용이고 주문 코드는 없습니다.
 
-An extended kit (look-ahead-safe backtests, net profit after every cost, a tamper-evident paper ledger, TradingAgents adapter; paper only) is in preparation.
+Extended kit (look-ahead-safe backtests, net profit after every cost, a tamper-evident paper ledger, TradingAgents adapter; paper only): https://www.postype.com/@jota-kit/post/23805170 (KRW 29,000).
 
 투자 자문이 아닙니다. Not investment advice.
 
