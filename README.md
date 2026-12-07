@@ -28,19 +28,11 @@ python scripts/netpnl.py --claim 110 --trades 18 --wins 18 --leverage 20 --round
 
 점검표만 보려면 [CHECKLIST.md](CHECKLIST.md).
 
-## 직접 검증까지 / Verify it yourself: AI Trading Lab
+## 직접 검증까지 / Verify it yourself
 
-남의 숫자가 아니라 **내 전략·내 AI 신호**를 검증하고 싶다면 유료판 **AI Trading Lab**:
-- 내일 가격을 엿보면 멈추는 선견 차단 백테스트
-- 수수료·스프레드·슬리피지·매도세·AI 사용료를 뺀 순수익, 그냥 들고 있기와 비교, 앞·뒤 절반 비교
-- AI 모델 학습 시점 이전 구간 경고
-- 진 거래까지 남고 고치면 티 나는 모의투자 공개 원장
-- TradingAgents(다중 에이전트) 판단을 신호로 받아 검증하는 연결 스크립트와 설치 안내
-- 모의 계산 전용, 주문 코드 없음
+내 전략·내 AI 신호를 선견 차단 백테스트, 비용을 뺀 순수익, 고칠 수 없는 모의투자 원장으로 검증하는 확장판 **AI Trading Lab**을 준비하고 있습니다. 모의 계산 전용이고 주문 코드는 없습니다.
 
-[AI Trading Lab — $19](PAID_LINK)
-
-Look-ahead-safe backtests, net profit after every cost, buy-and-hold comparison, training-cutoff warnings, a tamper-evident public paper ledger and a TradingAgents adapter. Paper only.
+An extended kit (look-ahead-safe backtests, net profit after every cost, a tamper-evident paper ledger, TradingAgents adapter; paper only) is in preparation.
 
 투자 자문이 아닙니다. Not investment advice.
 
