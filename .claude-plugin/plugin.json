@@ -1,0 +1,6 @@
+{
+  "name": "ai-trade-check",
+  "version": "1.0.0",
+  "description": "Verify 'I made X% trading with AI' claims: an 11-point checklist and a net-profit recalculator (costs, leverage, sample size). Verification only, no trading advice.",
+  "author": { "name": "jota" }
+}

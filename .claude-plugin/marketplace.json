@@ -1,0 +1,6 @@
+{
+  "name": "jota-trade-check",
+  "owner": { "name": "jota" },
+  "description": "Verify AI trading profit claims before you believe them.",
+  "plugins": [{ "name": "ai-trade-check", "source": "./" }]
+}
