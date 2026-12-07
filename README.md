@@ -3,6 +3,8 @@
 "AI 트레이딩으로 10시간 만에 +110%", "18승 0패". 이런 숫자를 믿기 전에 11칸 점검표와 계산기 하나로 다시 따져 봅니다.
 검증만 합니다. 종목·거래소를 추천하지 않고, 수익을 약속하지 않습니다.
 
+> 내 전략이나 AI 신호를 직접 검증하는 확장판 **AI Trading Lab** (29,000원, 모의 계산 전용·주문 코드 없음·투자 권유 아님): https://www.postype.com/@jota-kit/post/23805170
+
 Before you believe "+110% in 10 hours with an AI trading bot", run it through an 11-point checklist and a net-profit recalculator. Verification only; no picks, no promises.
 
 ## 설치 / Install
