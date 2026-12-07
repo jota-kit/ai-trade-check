@@ -1,11 +1,9 @@
 # ai-trade-check — "AI로 벌었다" 숫자 검증기
 
 "AI 트레이딩으로 10시간 만에 +110%", "18승 0패". 이런 숫자를 믿기 전에 11칸 점검표와 계산기 하나로 다시 따져 봅니다.
-검증만 합니다. 종목·거래소를 추천하지 않고, 수익을 약속하지 않습니다.
+> **AI가 짜 준 매매 전략, 실제로 벌었을까?** 수수료·슬리피지까지 뺀 진짜 손익을 내 전략으로 10분 만에 확인하는 확장판 **AI Trading Lab** — 29,000원, 커피 여섯 잔 값으로 실제 돈 넣기 전에 깨질 전략을 걸러 냅니다: https://www.postype.com/@jota-kit/post/23805170
 
-> 내 전략이나 AI 신호를 직접 검증하는 확장판 **AI Trading Lab** (29,000원, 모의 계산 전용·주문 코드 없음·투자 권유 아님): https://www.postype.com/@jota-kit/post/23805170
-
-Before you believe "+110% in 10 hours with an AI trading bot", run it through an 11-point checklist and a net-profit recalculator. Verification only; no picks, no promises.
+Before you believe "+110% in 10 hours with an AI trading bot", run it through an 11-point checklist and a net-profit recalculator.
 
 ## 설치 / Install
 
@@ -32,12 +30,12 @@ python scripts/netpnl.py --claim 110 --trades 18 --wins 18 --leverage 20 --round
 
 ## 직접 검증까지 / Verify it yourself
 
-내 전략·내 AI 신호를 미래 엿보기 차단 백테스트, 비용을 뺀 순수익, 고칠 수 없는 모의투자 원장으로 검증하는 확장판 **AI Trading Lab** (29,000원): https://www.postype.com/@jota-kit/post/23805170 — 모의 계산 전용이고 주문 코드는 없습니다.
+내 전략·내 AI 신호를 미래 엿보기 차단 백테스트, 비용을 뺀 순수익, 고칠 수 없는 모의투자 원장으로 검증하는 확장판 **AI Trading Lab** (29,000원): https://www.postype.com/@jota-kit/post/23805170
 
-Extended kit (look-ahead-safe backtests, net profit after every cost, a tamper-evident paper ledger, TradingAgents adapter; paper only): https://www.postype.com/@jota-kit/post/23805170 (KRW 29,000).
-
-투자 자문이 아닙니다. Not investment advice.
+Extended kit (look-ahead-safe backtests, net profit after every cost, a tamper-evident paper ledger, TradingAgents adapter): https://www.postype.com/@jota-kit/post/23805170 (KRW 29,000).
 
 ## 라이선스 / License
 
 MIT
+
+<sub>교육·분석용 도구이며 투자 판단과 결과는 본인 책임입니다.</sub>
