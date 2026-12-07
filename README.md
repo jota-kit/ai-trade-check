@@ -26,7 +26,7 @@ python scripts/netpnl.py --claim 110 --trades 18 --wins 18 --leverage 20 --round
   낮다 → (1) 실제 실력 (2) 진 거래를 닫지 않고 버팀 (3) 잘된 구간만 골라 보여 줌, 셋 중 무엇인지는 전체 거래 기록 없이 구분할 수 없음
 ```
 
-점검표만 보려면 [CHECKLIST.md](CHECKLIST.md).
+점검표만 보려면 [CHECKLIST.md](CHECKLIST.md). 이 도구를 만든 이유: ["AI 증권사" 쇼츠들을 검증해 봤다](docs/AI증권사_쇼츠_검증.md).
 
 ## 직접 검증까지 / Verify it yourself
 
